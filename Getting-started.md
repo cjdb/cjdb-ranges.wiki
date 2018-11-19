@@ -5,7 +5,7 @@
 * CMake >=3.12
 * Conan >=1.9
 
-You can alternatively use this [Docker] image to install all of the prerequisites in one go.
+You can alternatively use this [Docker] image to install all of the prerequisites in one go. Note that the path to the root of the clang-concepts directory is `/opt/clang-concepts`.
 
 ## Configuration
 
