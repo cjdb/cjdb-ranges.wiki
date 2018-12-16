@@ -32,5 +32,5 @@ The `cjdb` library promises the following for well-behaved users.
 * Documentation for all APIs.
 * C++ Standard library compatibility.
    * This doesn't mean that you can simply change a feature from `cjdb::foo` to `std::foo` when it becomes available. 
-   * The reverse is true: you  can drop a `std::foo` into `cjdb::foo` and expect identical behaviour.
+   * The reverse is true: you  can replace `std::foo` with `cjdb::foo` and expect identical behaviour.
       * This gives you the opportunity to take advantage of extensions, such as being allowed to take the address of a function-like interface, or pass a function-like interface as an argument.
